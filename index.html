@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Disc golf events, courses, and community dates in Isabella County, Michigan.">
+  <title>Isabella County Disc Golf</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- HTML: semantic landmarks, linked external CSS, flexible image and viewport meta. -->
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="index.html" aria-label="Isabella County Disc Golf home">
+        <img src="assets/logo-mark.svg" alt="" width="52" height="52">
+        <span>Isabella County <strong>Disc Golf</strong></span>
+      </a>
+      <p class="tagline">Play local. Meet your line.</p>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Main navigation">
+    <ul class="nav-list wrap">
+      <li><a class="active" aria-current="page" href="index.html">Events</a></li>
+      <li><a href="calendar.html">Schedule &amp; Info</a></li>
+      <li><a href="courses.html">Courses &amp; Clubs</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Isabella County, Michigan</p>
+        <h1 id="hero-title">Find your next disc golf event.</h1>
+        <p>Meet other players, try a local course, and add a little friendly competition to your week.</p>
+        <a class="button" href="#featured-events">View upcoming events</a>
+      </div>
+      <img class="hero-image" src="assets/course-hero.svg" alt="Illustrated disc golf basket beside a wooded fairway" width="720" height="480">
+    </section>
+
+    <section id="featured-events" class="content-section" aria-labelledby="events-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Community calendar</p>
+          <h2 id="events-title">Featured events</h2>
+        </div>
+        <p class="small-note">Times and details should be confirmed before travel.</p>
+      </div>
+
+      <div class="event-toolbar" aria-label="Filter event cards">
+        <span>Show:</span>
+        <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-button" type="button" data-filter="league" aria-pressed="false">Leagues</button>
+        <button class="filter-button" type="button" data-filter="social" aria-pressed="false">Social</button>
+        <button class="filter-button" type="button" data-filter="tournament" aria-pressed="false">Tournaments</button>
+      </div>
+
+      <div class="event-grid">
+        <article class="event-card" data-category="league">
+          <time datetime="2026"><span>Plan</span>01</time>
+          <div>
+            <p class="event-type">Weekly league</p>
+            <h3>Saturday Flex Start</h3>
+            <p>18 holes · Deerfield Nature Park</p>
+            <p class="event-meta">Confirm format and registration with the host</p>
+          </div>
+        </article>
+        <article class="event-card" data-category="social">
+          <time datetime="2026"><span>Plan</span>02</time>
+          <div>
+            <p class="event-type">Community round</p>
+            <h3>Beginner Field Day</h3>
+            <p>Putters and instruction · Deerfield Park</p>
+            <p class="event-meta">Confirm dates and beginner instructions</p>
+          </div>
+        </article>
+        <article class="event-card" data-category="tournament">
+          <time datetime="2027"><span>Plan</span>03</time>
+          <div>
+            <p class="event-type">Season opener</p>
+            <h3>Chippewa Challenge</h3>
+            <p>PDGA-style format · Mount Pleasant course</p>
+            <p class="event-meta">Confirm current division and registration details</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="callout" aria-labelledby="welcome-title">
+      <div>
+        <p class="eyebrow">New to the sport?</p>
+        <h2 id="welcome-title">You only need one disc to start.</h2>
+      </div>
+      <p>Use the Schedule &amp; Info page to learn round basics and the Courses &amp; Clubs page to find a place to play.</p>
+      <a class="button button-light" href="calendar.html">Plan your first round</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <p><strong>Isabella County Disc Golf</strong><br>A community event guide.</p>
+      <p>Student project · 2026</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

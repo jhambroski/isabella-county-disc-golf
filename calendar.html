@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Disc golf schedule, event table, and event announcement form for Isabella County.">
+  <title>Schedule &amp; Info | Isabella County Disc Golf</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- HTML: required table and associated-label form are placed in useful contexts. -->
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="index.html" aria-label="Isabella County Disc Golf home">
+        <img src="assets/logo-mark.svg" alt="" width="52" height="52">
+        <span>Isabella County <strong>Disc Golf</strong></span>
+      </a>
+      <p class="tagline">Play local. Meet your line.</p>
+    </div>
+  </header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <ul class="nav-list wrap">
+      <li><a href="index.html">Events</a></li>
+      <li><a class="active" aria-current="page" href="calendar.html">Schedule &amp; Info</a></li>
+      <li><a href="courses.html">Courses &amp; Clubs</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content" class="wrap">
+    <header class="page-intro">
+      <p class="eyebrow">Plan before you play</p>
+      <h1>Schedule &amp; event information</h1>
+      <p>Use this planning calendar to organize a community round while you verify current host registration and course conditions.</p>
+    </header>
+
+    <section class="content-section" aria-labelledby="schedule-title">
+      <h2 id="schedule-title">Draft event schedule</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Planning calendar for Isabella County disc golf events</caption>
+          <thead>
+            <tr>
+              <th scope="col">Date</th>
+              <th scope="col">Event</th>
+              <th scope="col">Location</th>
+              <th scope="col">Type</th>
+              <th scope="col">Starts</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Check current listings</td><td>Saturday Flex Start</td><td>Deerfield Nature Park</td><td>League</td><td>See host</td></tr>
+            <tr><td>Check current listings</td><td>Beginner Field Day</td><td>Deerfield Nature Park</td><td>Social</td><td>See host</td></tr>
+            <tr><td>Check current listings</td><td>Winter Tag Round</td><td>Mission Creek Park</td><td>League</td><td>See host</td></tr>
+            <tr><td>Check current listings</td><td>Disc Golf Tournament</td><td>Isabella County</td><td>Tournament</td><td>See host</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small-note">Planning entries do not invent confirmed events or dates. Use the public course and club resources below to confirm current schedules.</p>
+    </section>
+
+    <section class="schedule-grid content-section" aria-label="Round basics and event notification">
+      <article>
+        <p class="eyebrow">Round basics</p>
+        <h2>Before the first throw</h2>
+        <ol class="steps-list">
+          <li><strong>Check in.</strong> Find the tee, confirm the layout, and review the course map.</li>
+          <li><strong>Start safely.</strong> Throw only when the fairway ahead is clear.</li>
+          <li><strong>Count each throw.</strong> Move from the marked landing position toward the basket.</li>
+          <li><strong>Finish courteously.</strong> Return borrowed gear and leave the course clean.</li>
+        </ol>
+      </article>
+
+      <form id="event-form" class="event-form">
+        <h2>Get event alerts</h2>
+        <p>Choose the event updates you want. This draft stores no personal information.</p>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+
+        <fieldset>
+          <legend>Event types</legend>
+          <label><input type="checkbox" name="type" value="Leagues" checked> Leagues</label>
+          <label><input type="checkbox" name="type" value="Social rounds"> Social rounds</label>
+          <label><input type="checkbox" name="type" value="Tournaments"> Tournaments</label>
+        </fieldset>
+        <button class="button" type="submit">Save preferences</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <p><strong>Isabella County Disc Golf</strong><br>A community event guide.</p>
+      <p>Student project · 2026</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
