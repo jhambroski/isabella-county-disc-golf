@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Local disc golf courses and clubs in Isabella County, Michigan.">
   <title>Courses &amp; Clubs | Isabella County Disc Golf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <!-- HTML: semantic media section and organized local image assets. -->
 </head>
@@ -24,6 +27,8 @@
       <li><a href="index.html">Events</a></li>
       <li><a href="calendar.html">Schedule &amp; Info</a></li>
       <li><a class="active" aria-current="page" href="courses.html">Courses &amp; Clubs</a></li>
+      <li><a href="gear.html">Gear &amp; Favorites</a></li>
+      <li><a href="media.html">Media &amp; Notes</a></li>
     </ul>
   </nav>
 
@@ -61,11 +66,12 @@
         <h2 id="media-title">Disc golf at DeLaveaga</h2>
         <p>A short public-domain demonstration of disc golf play. It shows the relationship among the fairway, throwing line, and basket.</p>
       </div>
-      <video controls preload="metadata" poster="assets/course-hero.svg">
+      <video controls preload="none" poster="assets/course-hero.svg" aria-label="Disc golfers playing at DeLaveaga">
         <source src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Eric_Wu_and_Scott_Schiller_playing_disc_golf_at_DeLaveaga.webm" type="video/webm">
+        <track kind="captions" src="assets/disc-golf-video.vtt" srclang="en" label="English captions" default>
         Your browser does not support embedded video.
       </video>
-      <p class="video-credit">Video: Eric Wu and Scott Schiller playing disc golf at DeLaveaga, <a href="https://commons.wikimedia.org/wiki/File:Eric_Wu_and_Scott_Schiller_playing_disc_golf_at_DeLaveaga.webm" target="_blank" rel="noopener">Wikimedia Commons</a>.</p>
+      <p class="video-credit">Video by Scott Schiller, featuring Eric Wu, licensed under <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>. <a href="https://commons.wikimedia.org/wiki/File:Eric_Wu_and_Scott_Schiller_playing_disc_golf_at_DeLaveaga.webm" target="_blank" rel="noopener">Source and attribution</a>.</p>
     </section>
 
     <aside class="callout resource-callout" aria-labelledby="resources-title">

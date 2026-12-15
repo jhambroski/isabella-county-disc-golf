@@ -1,6 +1,6 @@
 /*
   CSS: external Grid/Flex layout, mobile media queries, keyboard focus,
-  flexible media, and readable high-contrast colors.
+  flexible media, readable contrast, responsive table cards, and hover feedback.
 */
 :root {
   --ink: #173e35;
@@ -18,7 +18,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink-dark);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "DM Sans", Arial, Helvetica, sans-serif;
   font-size: 1rem;
   line-height: 1.6;
 }
@@ -30,7 +30,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   outline-offset: 3px;
 }
 h1, h2, h3, p { margin-top: 0; }
-h1, h2, h3 { line-height: 1.12; }
+h1, h2, h3 { font-family: "Barlow Condensed", Impact, sans-serif; line-height: 1.12; }
 h1 { max-width: 13ch; margin-bottom: .7rem; font-size: clamp(2.5rem, 7vw, 4.8rem); }
 h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); }
 .wrap { width: min(1120px, calc(100% - 2.5rem)); margin-inline: auto; }
@@ -75,6 +75,7 @@ h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); }
 .site-nav { background: var(--gold); }
 .nav-list {
   display: flex;
+  flex-wrap: wrap;
   gap: .4rem;
   margin: 0 auto;
   padding: .55rem 0;
@@ -145,8 +146,10 @@ h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); }
   font: inherit;
   font-weight: 800;
   cursor: pointer;
+  transition: background-color .18s ease, color .18s ease, border-color .18s ease, transform .18s ease;
 }
 .filter-button.active { background: var(--ink); color: white; }
+.filter-button:hover { transform: translateY(-2px); border-color: var(--orange); background: var(--orange); color: white; }
 .event-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
 .event-card {
   display: grid;
@@ -217,6 +220,22 @@ tbody tr:nth-child(even) { background: #f7faf5; }
 .course-card { border: 1px solid var(--line); background: white; }
 .course-card img { width: 100%; height: 260px; object-fit: cover; }
 .course-card div { padding: 1.5rem; }
+.gear-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.gear-card { padding: 1.5rem; border: 1px solid var(--line); border-top: 5px solid var(--orange); background: white; }
+.personal-pick { max-width: 520px; margin-bottom: 1.5rem; }
+.personal-pick h3 { font-size: 1.5rem; }
+.gear-card h2 { font-size: 1.45rem; }
+.disc-swatch { display: grid; width: 84px; height: 84px; margin-bottom: 1rem; place-items: center; border: 8px solid var(--ink); border-radius: 50%; background: var(--gold); color: var(--ink-dark); font-size: .75rem; font-weight: 900; }
+.disc-swatch.midrange { border-color: #3b785f; background: #d7e8d2; }
+.disc-swatch.driver { border-color: #a64b2b; background: #f2b187; }
+.favorite-form { max-width: 760px; padding: 1.5rem; border: 1px solid var(--line); background: var(--cream); }
+.favorite-form label { display: block; margin-top: .8rem; font-weight: 800; }
+.favorite-form input, .favorite-form select { width: 100%; min-height: 46px; padding: .65rem; border: 2px solid #91a096; background: white; font: inherit; }
+.favorite-summary { min-height: 2rem; margin-top: 1rem; color: var(--ink); font-weight: 800; }
+.media-card { padding: 1.5rem; border: 1px solid var(--line); background: white; }
+.media-card video, .media-card audio { width: 100%; margin-top: 1rem; }
+.media-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.media-credit { margin: .75rem 0 0; color: var(--muted); font-size: .82rem; }
 .media-section {
   display: grid;
   grid-template-columns: .8fr 1.2fr;
@@ -238,24 +257,70 @@ tbody tr:nth-child(even) { background: #f7faf5; }
   .wrap { width: min(100% - 1.5rem, 1120px); }
   .header-inner { min-height: 100px; }
   .tagline { display: none; }
-  .nav-list { gap: .25rem; overflow-x: auto; }
+  .nav-list { gap: .25rem; }
   .nav-list a { white-space: nowrap; }
   .hero { grid-template-columns: 1fr; min-height: auto; gap: 2rem; padding-block: 2.5rem; }
   .hero-image { box-shadow: 7px 7px 0 var(--gold); }
-  .event-grid, .course-grid, .schedule-grid, .media-section { grid-template-columns: 1fr; }
+  .event-grid, .course-grid, .schedule-grid, .media-section, .gear-grid, .media-grid { grid-template-columns: 1fr; }
   .section-heading { align-items: start; flex-direction: column; gap: .5rem; }
   .callout, .resource-callout { grid-template-columns: 1fr; }
   .course-card img { height: 220px; }
   .footer-inner { align-items: flex-start; flex-direction: column; }
 }
+@media (max-width: 700px) {
+  /* Review improvement: label each table cell so the schedule fits narrow screens without side-scrolling. */
+  .table-wrap { overflow: visible; border: 0; }
+  table, tbody { display: block; }
+  thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+  }
+  tbody { display: grid; gap: .75rem; }
+  tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .35rem .7rem;
+    padding: .75rem;
+    border: 1px solid var(--line);
+    background: white;
+  }
+  tbody td {
+    min-width: 0;
+    padding: .2rem;
+    border: 0;
+    font-size: .86rem;
+    overflow-wrap: anywhere;
+  }
+  tbody td::before {
+    display: block;
+    color: var(--muted);
+    content: attr(data-label);
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+  }
+  tbody td:nth-child(2) { grid-column: 1 / -1; }
+}
 @media (max-width: 420px) {
   .brand img { width: 44px; }
   .brand strong { font-size: 1.2rem; }
   .nav-list { padding-block: .65rem; }
-  .nav-list a { padding-inline: .65rem; font-size: .9rem; }
+  .nav-list a { padding: .4rem .55rem; font-size: .85rem; }
   h1 { font-size: 2.35rem; }
   .event-card { grid-template-columns: 64px 1fr; }
   .event-card time { font-size: 1.25rem; }
   .course-card img { height: 180px; }
   .callout { padding: 1.25rem; }
+  .gear-card, .media-card { padding: 1.1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .filter-button { transition: none; }
+  .filter-button:hover { transform: none; }
 }

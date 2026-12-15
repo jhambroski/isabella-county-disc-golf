@@ -37,4 +37,16 @@ document.addEventListener("DOMContentLoaded", function () {
       status.classList.toggle("success", checkedTypes.length > 0);
     });
   }
+
+  const favoriteForm = document.querySelector("#favorite-form");
+  if (favoriteForm) {
+    favoriteForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      const disc = favoriteForm.querySelector("#favorite-disc").value.trim();
+      const course = favoriteForm.querySelector("#favorite-course").value;
+      const hole = favoriteForm.querySelector("#favorite-hole").value.trim();
+      const summary = document.querySelector("#favorite-summary");
+      summary.textContent = "Your pick: " + disc + " at " + course + (hole ? ", hole " + hole : "") + ".";
+    });
+  }
 });
