@@ -13,7 +13,7 @@ PAGE CHECKS
 PASS: index.html loads at the local root.
 PASS: calendar.html loads and contains an accessible table and form.
 PASS: courses.html loads and contains accessible course cards and HTML5 video.
-PASS: gear.html identifies the author's Discraft Zombie favorite and the local-picks form displays selected values.
+PASS: gear.html identifies the author's Discraft Zombie favorite and both supplied favorite holes: CMU course hole 12 and Deerfield Wildwoods hole 9.
 PASS: media.html loads and contains HTML5 video and audio with attribution.
 PASS: Video has an English caption track; the audio has a readable description and credit.
 PASS: styles.css loads locally on all pages.
@@ -25,7 +25,7 @@ INTERACTION CHECKS
 PASS: Event filter buttons update aria-pressed and card visibility.
 PASS: Leagues filter leaves only the league event card visible.
 PASS: Event form submission produces visible status text.
-PASS: Favorites form starts with the author's Discraft Zombie pick and displays a user-entered hole.
+PASS: Favorites form starts with the author's Discraft Zombie pick and Deerfield Wildwoods hole 9, and displays updated selections.
 PASS: Skip link, visible focus styles, labels, captions, and semantic landmarks are present.
 
 PUBLICATION CHECK
@@ -35,5 +35,4 @@ PASS: Public URL loads successfully: https://jhambroski.github.io/isabella-count
 
 KNOWN LIMITATIONS
 - Event entries are explicitly labeled as planning entries until confirmed public dates are supplied.
-- Add the author's favorite course-hole details when supplied.
 - Course photography and confirmed event dates/links remain content improvements.

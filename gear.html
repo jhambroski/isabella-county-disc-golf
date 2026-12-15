@@ -67,27 +67,32 @@
 
     <section class="content-section" aria-labelledby="personal-pick-title">
       <p class="eyebrow">Make this guide personal</p>
-      <h2 id="personal-pick-title">What disc and local hole would you recommend?</h2>
+      <h2 id="personal-pick-title">My disc and favorite local holes</h2>
       <article class="gear-card personal-pick">
         <p class="eyebrow">My favorite disc</p>
         <div class="disc-swatch driver" aria-hidden="true">Z</div>
         <h3>Discraft Zombie</h3>
-        <p>This is my favorite disc. I’m still adding a favorite Isabella County hole to the guide.</p>
+        <p>This is my favorite disc.</p>
+        <p class="eyebrow">My favorite local holes</p>
+        <ul>
+          <li><strong>Central Michigan University course:</strong> Hole 12.</li>
+          <li><strong>Deerfield Nature Park (Wildwoods):</strong> Hole 9.</li>
+        </ul>
       </article>
-      <p>The feedback suggested adding favorite gear and holes at CMU or Deerfield. Share a hole you enjoy with the form; your response appears on this page and is not sent or stored.</p>
+      <p>Share another favorite with the form; your response appears on this page and is not sent or stored.</p>
       <form id="favorite-form" class="favorite-form">
         <label for="favorite-disc">Favorite disc or mold</label>
         <input id="favorite-disc" name="favorite-disc" type="text" value="Discraft Zombie" required>
         <label for="favorite-course">Course or local spot</label>
         <select id="favorite-course" name="favorite-course">
-          <option>Deerfield Nature Park</option>
-          <option>Central Michigan University area</option>
-          <option>Another Isabella County spot</option>
+          <option value="Deerfield Nature Park (Wildwoods)">Deerfield Nature Park — Wildwoods</option>
+          <option value="Central Michigan University course">Central Michigan University course</option>
+          <option value="Another Isabella County spot">Another Isabella County spot</option>
         </select>
         <label for="favorite-hole">Favorite hole (optional)</label>
-        <input id="favorite-hole" name="favorite-hole" type="text" placeholder="Hole number or a short description">
+        <input id="favorite-hole" name="favorite-hole" type="text" value="9" placeholder="Hole number or a short description">
         <button class="button" type="submit">Show my pick</button>
-        <p id="favorite-summary" class="favorite-summary" role="status" aria-live="polite">Current pick: Discraft Zombie. Add a course and hole to share a local favorite.</p>
+        <p id="favorite-summary" class="favorite-summary" role="status" aria-live="polite">Current pick: Discraft Zombie at Deerfield Nature Park (Wildwoods), hole 9.</p>
       </form>
     </section>
 

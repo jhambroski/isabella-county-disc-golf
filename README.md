@@ -23,4 +23,10 @@ This project contains five linked HTML pages, one external stylesheet, one exter
 ## Remaining final-work items
 
 1. Replace planning entries with confirmed public event dates and host links.
-2. Replace illustrated course artwork with original or properly attributed local course photography and add the author's favorite local hole.
+2. Replace illustrated course artwork with original or properly attributed local course photography.
+
+## Author's favorites
+
+- Favorite disc: Discraft Zombie.
+- Favorite hole: CMU course, hole 12.
+- Favorite hole: Deerfield Nature Park's Wildwoods course, hole 9.
