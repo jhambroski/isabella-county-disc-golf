@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Disc golf gear ideas and a personal favorites form for Isabella County players.">
+  <title>Gear &amp; Favorites | Isabella County Disc Golf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- HTML: a fifth cohesive page adds disc guidance and a visitor-personalized local favorite. -->
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="index.html" aria-label="Isabella County Disc Golf home">
+        <img src="assets/logo-mark.svg" alt="" width="52" height="52">
+        <span>Isabella County <strong>Disc Golf</strong></span>
+      </a>
+      <p class="tagline">Play local. Meet your line.</p>
+    </div>
+  </header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <ul class="nav-list wrap">
+      <li><a href="index.html">Events</a></li>
+      <li><a href="calendar.html">Schedule &amp; Info</a></li>
+      <li><a href="courses.html">Courses &amp; Clubs</a></li>
+      <li><a class="active" aria-current="page" href="gear.html">Gear &amp; Favorites</a></li>
+      <li><a href="media.html">Media &amp; Notes</a></li>
+    </ul>
+  </nav>
+  <main id="main-content" class="wrap">
+    <header class="page-intro">
+      <p class="eyebrow">Find your comfortable throw</p>
+      <h1>Discs, local picks, and your own style</h1>
+      <p>You do not need a large bag to enjoy a round. Start with a disc that feels good in your hand, then learn how it flies on the courses you play most.</p>
+    </header>
+
+    <section class="content-section" aria-labelledby="disc-types-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A simple starting point</p>
+          <h2 id="disc-types-title">Three useful disc types</h2>
+        </div>
+        <p class="small-note">These are general recommendations, not personal picks attributed to the site author.</p>
+      </div>
+      <div class="gear-grid">
+        <article class="gear-card">
+          <div class="disc-swatch">PUTTER</div>
+          <h2>Putter</h2>
+          <p>Slower and easy to control at short range. A good choice for putting practice and learning a smooth release.</p>
+        </article>
+        <article class="gear-card">
+          <div class="disc-swatch midrange">MID</div>
+          <h2>Midrange</h2>
+          <p>A versatile option for approach shots and controlled fairway throws. Many beginners can play a full round with one.</p>
+        </article>
+        <article class="gear-card">
+          <div class="disc-swatch driver">FAIRWAY</div>
+          <h2>Fairway driver</h2>
+          <p>Useful when you want more distance, but choose control over speed while building consistent technique.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section" aria-labelledby="personal-pick-title">
+      <p class="eyebrow">Make this guide personal</p>
+      <h2 id="personal-pick-title">What disc and local hole would you recommend?</h2>
+      <article class="gear-card personal-pick">
+        <p class="eyebrow">My favorite disc</p>
+        <div class="disc-swatch driver" aria-hidden="true">Z</div>
+        <h3>Discraft Zombie</h3>
+        <p>This is my favorite disc. I’m still adding a favorite Isabella County hole to the guide.</p>
+      </article>
+      <p>The feedback suggested adding favorite gear and holes at CMU or Deerfield. Share a hole you enjoy with the form; your response appears on this page and is not sent or stored.</p>
+      <form id="favorite-form" class="favorite-form">
+        <label for="favorite-disc">Favorite disc or mold</label>
+        <input id="favorite-disc" name="favorite-disc" type="text" value="Discraft Zombie" required>
+        <label for="favorite-course">Course or local spot</label>
+        <select id="favorite-course" name="favorite-course">
+          <option>Deerfield Nature Park</option>
+          <option>Central Michigan University area</option>
+          <option>Another Isabella County spot</option>
+        </select>
+        <label for="favorite-hole">Favorite hole (optional)</label>
+        <input id="favorite-hole" name="favorite-hole" type="text" placeholder="Hole number or a short description">
+        <button class="button" type="submit">Show my pick</button>
+        <p id="favorite-summary" class="favorite-summary" role="status" aria-live="polite">Current pick: Discraft Zombie. Add a course and hole to share a local favorite.</p>
+      </form>
+    </section>
+
+    <aside class="callout" aria-labelledby="course-story-title">
+      <div>
+        <p class="eyebrow">Local knowledge</p>
+        <h2 id="course-story-title">A favorite hole is a story, not just a score.</h2>
+      </div>
+      <p>Share what makes your pick memorable: a tight wooded line, a satisfying putt, or a view that makes you pause between throws.</p>
+      <a class="button button-light" href="courses.html">Explore local courses</a>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <p><strong>Isabella County Disc Golf</strong><br>A community event guide.</p>
+      <p>Student project · 2026</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+ISABELLA COUNTY DISC GOLF - LOCAL QA RESULTS
+Test date: December 14, 2026
+
+RESPONSIVE CHECKS
+PASS: 320 CSS pixels - five pages loaded and narrow layouts remained usable.
+PASS: 768 CSS pixels - navigation and primary content remained usable.
+PASS: 1280 CSS pixels - desktop Grid and Flex layouts rendered correctly.
+PASS: Schedule table changes to labeled cards on narrow screens instead of requiring horizontal scrolling.
+PASS: League, Social, and Tournament filters have hover and keyboard-focus feedback.
+PASS: Shared typography uses two Google Fonts with system fallbacks.
+
+PAGE CHECKS
+PASS: index.html loads at the local root.
+PASS: calendar.html loads and contains an accessible table and form.
+PASS: courses.html loads and contains accessible course cards and HTML5 video.
+PASS: gear.html identifies the author's Discraft Zombie favorite and the local-picks form displays selected values.
+PASS: media.html loads and contains HTML5 video and audio with attribution.
+PASS: Video has an English caption track; the audio has a readable description and credit.
+PASS: styles.css loads locally on all pages.
+PASS: script.js loads locally on all pages.
+PASS: local logo, illustrations, captions, and birdsong asset load successfully.
+PASS: internal page navigation and links are present.
+
+INTERACTION CHECKS
+PASS: Event filter buttons update aria-pressed and card visibility.
+PASS: Leagues filter leaves only the league event card visible.
+PASS: Event form submission produces visible status text.
+PASS: Favorites form starts with the author's Discraft Zombie pick and displays a user-entered hole.
+PASS: Skip link, visible focus styles, labels, captions, and semantic landmarks are present.
+
+PUBLICATION CHECK
+PASS: GitHub repository created at jhambroski/isabella-county-disc-golf.
+PASS: GitHub Pages enabled from main branch and root folder.
+PASS: Public URL loads successfully: https://jhambroski.github.io/isabella-county-disc-golf/
+
+KNOWN LIMITATIONS
+- Event entries are explicitly labeled as planning entries until confirmed public dates are supplied.
+- Add the author's favorite course-hole details when supplied.
+- Course photography and confirmed event dates/links remain content improvements.

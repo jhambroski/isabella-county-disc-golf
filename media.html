@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Disc golf video, outdoor ambience audio, and project notes for Isabella County.">
+  <title>Media &amp; Notes | Isabella County Disc Golf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- HTML: two accessible multimedia examples and comments on implemented peer feedback. -->
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="index.html" aria-label="Isabella County Disc Golf home">
+        <img src="assets/logo-mark.svg" alt="" width="52" height="52">
+        <span>Isabella County <strong>Disc Golf</strong></span>
+      </a>
+      <p class="tagline">Play local. Meet your line.</p>
+    </div>
+  </header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <ul class="nav-list wrap">
+      <li><a href="index.html">Events</a></li>
+      <li><a href="calendar.html">Schedule &amp; Info</a></li>
+      <li><a href="courses.html">Courses &amp; Clubs</a></li>
+      <li><a href="gear.html">Gear &amp; Favorites</a></li>
+      <li><a class="active" aria-current="page" href="media.html">Media &amp; Notes</a></li>
+    </ul>
+  </nav>
+  <main id="main-content" class="wrap">
+    <header class="page-intro">
+      <p class="eyebrow">Watch, listen, and plan</p>
+      <h1>Disc golf media &amp; project notes</h1>
+      <p>Two media examples add atmosphere and a look at how a disc golf round unfolds. The outdoor recording is credited to its creator and is not presented as an Isabella County field recording.</p>
+    </header>
+
+    <section class="media-grid content-section" aria-label="Video and audio examples">
+      <article class="media-card">
+        <p class="eyebrow">Video</p>
+        <h2>Play at DeLaveaga</h2>
+        <p>Watch players choose a line and play toward the basket.</p>
+        <video controls preload="none" poster="assets/course-hero.svg" aria-label="Disc golfers playing at DeLaveaga">
+          <source src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Eric_Wu_and_Scott_Schiller_playing_disc_golf_at_DeLaveaga.webm" type="video/webm">
+          <track kind="captions" src="assets/disc-golf-video.vtt" srclang="en" label="English captions" default>
+          Your browser does not support embedded video.
+        </video>
+        <p class="media-credit">Video by Scott Schiller, featuring Eric Wu, licensed under <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>. <a href="https://commons.wikimedia.org/wiki/File:Eric_Wu_and_Scott_Schiller_playing_disc_golf_at_DeLaveaga.webm" target="_blank" rel="noopener">Source and attribution</a>.</p>
+      </article>
+      <article class="media-card">
+        <p class="eyebrow">Audio</p>
+        <h2>Birdsong in a woodland</h2>
+        <p>A 30-second morning birdsong recording evokes the outdoor quiet between throws.</p>
+        <audio controls preload="metadata" aria-label="Birdsong recorded in Bourne Woods, England">
+          <source src="assets/birdsong-bourne-woods.mp3" type="audio/mpeg">
+          Your browser does not support embedded audio.
+        </audio>
+        <p class="media-credit">“Birdsong Bourne Woods 2020-04-27 0722” by Robert EA Harvey, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. <a href="https://commons.wikimedia.org/wiki/File:Birdsong_Bourne_Woods_2020-04-27_0722.mp3" target="_blank" rel="noopener">Source and attribution</a>.</p>
+      </article>
+    </section>
+
+    <section class="content-section" aria-labelledby="feedback-title">
+      <p class="eyebrow">Peer feedback applied</p>
+      <h2 id="feedback-title">What changed from the review</h2>
+      <ul class="steps-list">
+        <li><strong>Small-screen schedule:</strong> At narrow widths, each table row becomes a labeled card so visitors can read it without horizontal scrolling.</li>
+        <li><strong>Filter feedback:</strong> League, Social, and Tournament buttons now have a clear hover treatment, plus keyboard focus styling.</li>
+        <li><strong>More personal media and content:</strong> Added video, audio, the author's Discraft Zombie favorite, and a place to share a favorite local hole.</li>
+      </ul>
+      <p class="small-note">Still to personalize: add the author's favorite course hole and original Isabella County course photos when supplied.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <p><strong>Isabella County Disc Golf</strong><br>A community event guide.</p>
+      <p>Student project · 2026</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
