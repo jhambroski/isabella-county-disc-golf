@@ -1,5 +1,5 @@
 ISABELLA COUNTY DISC GOLF - LOCAL QA RESULTS
-Test date: December 14, 2026
+Test date: December 15, 2026
 
 RESPONSIVE CHECKS
 PASS: 320 CSS pixels - five pages loaded and narrow layouts remained usable.
@@ -17,7 +17,7 @@ PASS: gear.html identifies the author's Discraft Zombie favorite and both suppli
 PASS: media.html loads and contains HTML5 video and audio with attribution.
 PASS: Video has an English caption track; the audio has a readable description and credit.
 PASS: styles.css loads locally on all pages.
-PASS: script.js loads locally on all pages.
+PASS: deferred script.js loads on all pages and uses named event handlers for filtering and forms.
 PASS: local logo, illustrations, captions, and birdsong asset load successfully.
 PASS: internal page navigation and links are present.
 
@@ -26,6 +26,7 @@ PASS: Event filter buttons update aria-pressed and card visibility.
 PASS: Leagues filter leaves only the league event card visible.
 PASS: Event form submission produces visible status text.
 PASS: Favorites form starts with the author's Discraft Zombie pick and Deerfield Wildwoods hole 9, and displays updated selections.
+PASS: No JavaScript console errors during tested filter and form interactions.
 PASS: Skip link, visible focus styles, labels, captions, and semantic landmarks are present.
 
 PUBLICATION CHECK
@@ -36,3 +37,4 @@ PASS: Public URL loads successfully: https://jhambroski.github.io/isabella-count
 KNOWN LIMITATIONS
 - Event entries are explicitly labeled as planning entries until confirmed public dates are supplied.
 - Course photography and confirmed event dates/links remain content improvements.
+- Two-browser testing and formal HTML/CSS validation are not documented yet.

@@ -4,7 +4,7 @@
 
 Published draft: https://jhambroski.github.io/isabella-county-disc-golf/
 
-This project contains five linked HTML pages, one external stylesheet, one external JavaScript file, two Google Fonts, organized media assets, a semantic table, an associated-label form, and video and audio examples.
+This project contains five linked HTML pages, one external stylesheet, one deferred external JavaScript file with named handlers, two Google Fonts, organized media assets, a semantic table, an associated-label form, and video and audio examples.
 
 ## QA checklist
 
@@ -15,6 +15,7 @@ This project contains five linked HTML pages, one external stylesheet, one exter
 - JavaScript event filtering was tested: the Leagues filter displays only the league card.
 - JavaScript form feedback was tested: preferences update visible status text after submission.
 - The local-picks form updates a visible personalized summary.
+- JavaScript enhancement: category filters show matching events, and forms update accessible status text.
 - Each page uses the same external stylesheet and external JavaScript file.
 - Internal navigation and local assets are present.
 - External course and event resources open in new tabs with `noopener`.
